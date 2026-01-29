@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+  text-align: center;
+}
+.container {
+  padding: 60px 20px;
+}
+h1 {
+  font-size: 3rem;
+}
+.heart {
+  font-size: 90px;
+  animation: beat 1s infinite;
+}
+.card {
+  background: rgba(255,255,255,0.2);
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 25px;
+  backdrop-filter: blur(8px);
+}
+.message {
+  font-size: 1.3rem;
+  line-height: 1.6;
+}
+button {
+  margin-top: 20px;
+  padding: 14px 28px;
+  border-radius: 30px;
+  border: none;
+  background: #ff2e63;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.hidden { display: none; }
+@keyframes beat {
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.2)}
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Happy Valentine’s Day ❤️</h1>
+  <div class="heart">💖</div>
+
+  <div class="card">
+    <p class="message">
+      You make my days brighter and my heart happier.
+      Every little moment with you means everything to me.
+    </p>
+    <button onclick="reveal()">Tap here 💌</button>
+    <p id="love" class="message hidden">
+      I love you endlessly ❤️<br>
+      Today, tomorrow, and always.
+    </p>
+  </div>
+
+  <p>Made with love just for you 🌹</p>
+</div>
+<script>
+function reveal(){
+  document.getElementById('love').classList.remove('hidden');
+}
+</script>
+</body>
+</html>
